@@ -1,0 +1,10 @@
+# Compiled Nexo Maker expansion bundles
+*.nxe
+
+# Node / editor artifacts
+node_modules/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
